@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-obsidian: #08080C;
+  --color-obsidian-card: #101117;
+  --color-obsidian-elevated: #171923;
+  --color-gold-300: #F8E7A6;
+  --color-gold-400: #E5C158;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #B59024;
+  --color-ivory: #F5F2EB;
+  --color-muted: #9A9589;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #08080C;
+    color: #F5F2EB;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Luxury glass surfaces */
+.luxe-panel {
+  background: linear-gradient(180deg, rgba(22, 24, 34, 0.88) 0%, rgba(13, 14, 20, 0.94) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.16);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(18px);
+}
+
+.luxe-panel-gold {
+  background: linear-gradient(145deg, rgba(28, 25, 18, 0.92) 0%, rgba(14, 14, 20, 0.96) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 20px 50px rgba(212, 175, 55, 0.08), inset 0 1px 0 rgba(248, 231, 166, 0.12);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF3C4 0%, #D4AF37 48%, #B0871C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-button {
+  background: linear-gradient(135deg, #F3D578 0%, #D4AF37 52%, #B58D22 100%);
+  color: #0A0A0E;
+  box-shadow: 0 8px 28px rgba(212, 175, 55, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: all 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gold-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 34px rgba(212, 175, 55, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.gold-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.25);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.5);
+}
+
+/* Range input luxury styling */
+input[type="range"] {
+  accent-color: #D4AF37;
+}
